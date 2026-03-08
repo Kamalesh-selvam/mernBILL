@@ -1,0 +1,16 @@
+{
+  "services": {
+    "backend": {
+      "root": "backend",
+      "buildCommand": "npm install",
+      "startCommand": "npm start",
+      "envPrefix": ""
+    },
+    "frontend": {
+      "root": "frontend",
+      "buildCommand": "npm install && npm run build",
+      "startCommand": "npm start",
+      "envPrefix": "REACT_APP_"
+    }
+  }
+}
