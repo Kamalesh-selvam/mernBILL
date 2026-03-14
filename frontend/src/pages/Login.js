@@ -73,11 +73,7 @@ const Login = () => {
           Don't have an account? <Link to="/signup">Signup here</Link>
         </p>
 
-        <div className="demo-info">
-          <p><strong>Demo Credentials:</strong></p>
-          <p>Admin: admin@example.com / password123</p>
-          <p>Staff: staff@example.com / password123</p>
-        </div>
+
       </div>
     </div>
   );
