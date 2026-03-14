@@ -3,7 +3,7 @@ import React, { useEffect, useState } from 'react';
 import { reportService } from '../services/api';
 import {
   LineChart, Line, BarChart, Bar, XAxis, YAxis, CartesianGrid,
-  Tooltip, Legend, ResponsiveContainer, PieChart, Pie, Cell
+  Tooltip, Legend, ResponsiveContainer
 } from 'recharts';
 import '../styles/reports.css';
 
@@ -67,8 +67,6 @@ const Reports = () => {
     quantity: p.totalQuantitySold,
     revenue: p.totalRevenue
   }));
-
-  const COLORS = ['#8884d8', '#82ca9d', '#ffc658', '#ff7c7c', '#8dd1e1'];
 
   if (loading) return <div className="loading">Loading reports...</div>;
 
